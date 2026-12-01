@@ -43,7 +43,7 @@ export class PayMyBillCard {
     //Click on the Pay My Bill Link
     async clickPayMyBill() {
         await this.page.keyboard.press('PageDown');
-        await this.page.pause();
+        //await this.page.pause();
         await this.payMyBillLink.click();
     }
     async clickOnCreditCard() {
