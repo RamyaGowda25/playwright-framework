@@ -14,7 +14,7 @@ module.exports = defineConfig({
   reporter: 'html',
 
   use: {
-    headless: false,
+   headless: !!process.env.CI,
     trace: 'on',
     screenshot: 'on',
     //video: 'off',
