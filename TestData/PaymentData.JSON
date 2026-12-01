@@ -1,0 +1,18 @@
+[
+    {
+    "accountNumber": "75613305",
+    "cardName":"MasterCard",
+    "cardNumber": "5555555555554444",
+    "expiry": "12/30",
+    "cvv": "123",
+    "amount":"10"
+  },
+  {
+    "accountNumber": "75612780",
+    "cardName":"VISA",
+    "cardNumber": "4111111111111111",
+    "expiry": "12/30",
+    "cvv": "456",
+    "amount":"20"
+  }
+]
