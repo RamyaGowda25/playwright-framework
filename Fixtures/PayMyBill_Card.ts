@@ -1,4 +1,4 @@
-import { test as base, expect } from './baseFixture';
+import { test as base, expect } from './BaseFixture';
 import { PayMyBillCard } from '../Pages/PayMyBillCard';
 type MyFixtures = {
     payMyBillPage: PayMyBillCard;
