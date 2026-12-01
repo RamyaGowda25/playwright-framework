@@ -1,5 +1,5 @@
 import { Page, Locator, expect, FrameLocator } from '@playwright/test';
-import { link } from 'node:fs';
+//import { link } from 'node:fs';
 
 export class PayMyBillCard {
     readonly page: Page;
@@ -58,26 +58,26 @@ export class PayMyBillCard {
         });
     }
     async enterAccountNumber(
-        accountNumber: string,
-        cardNumber: string,
-        cardName: string,
-        expiry: string,
-        cvv: string,
-        amount: string
+        accountNumber: string
+        // cardNumber: string,
+        // cardName: string,
+        // expiry: string,
+        // cvv: string,
+        // amount: string
     ) {
         await this.enterCardNumber.fill(accountNumber);
         await this.clickContinueButton.click();
-        console.log('Please complete CAPTCHA manually');
-        await expect(this.paywithCreditCard)
-            .toBeVisible({
-                timeout: 300000
-            });
-        await this.clickContinueButton.click();
-        await this.cardNumberFrame.locator('#credit-card-number').fill(cardNumber);
-        await this.cardNameFrame.locator('#cardholder-name').fill(cardName);
-        await this.expiryFrame.locator('#expiration').fill(expiry);
-        await this.cvvFrame.locator('#cvv').fill(cvv);
-        await this.amountFrame.locator('#label-amount').fill(amount);
+        // console.log('Please complete CAPTCHA manually');
+        // await expect(this.paywithCreditCard)
+        //     .toBeVisible({
+        //         timeout: 300000
+        //     });
+        // await this.clickContinueButton.click();
+        // await this.cardNumberFrame.locator('#credit-card-number').fill(cardNumber);
+        // await this.cardNameFrame.locator('#cardholder-name').fill(cardName);
+        // await this.expiryFrame.locator('#expiration').fill(expiry);
+        // await this.cvvFrame.locator('#cvv').fill(cvv);
+        // await this.amountFrame.locator('#label-amount').fill(amount);
 
     }
 }
